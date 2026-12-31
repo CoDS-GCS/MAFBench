@@ -1,12 +1,18 @@
+# MAFBench: A Benchmark Suite for Multi-Agent LLM Frameworks
+
 [![Python 3.12.3](https://img.shields.io/badge/python-3.12.3-blue.svg)](https://www.python.org/downloads/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Research](https://img.shields.io/badge/status-research-orange.svg)]()
 
-![MASBench](slogan.png)
+MAFBench measures how the architecture of an LLM agent framework affects its performance. It fixes the LLM and changes only the design choices: orchestration, memory, planning, specialization and communication topology.
 
-MAFBench is a unified benchmark suite for systematically analyzing architectural design choices in LLM-based agent frameworks — spanning orchestration, memory, planning, specialization, and multi-agent coordination under controlled execution. The suite isolates framework-level effects from model capabilities and task complexity, enabling controlled evaluation of single-agent and multi-agent architectural design choices.
+**Paper:** [Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance](https://doi.org/10.1145/3856318), Proc. ACM Manag. Data (SIGMOD 2027). [arXiv](https://arxiv.org/abs/2602.03128)
 
-<!-- **Resources**: [Website](https://cods.ai/Multi_Agent_Design/) | [Paper](https://arxiv.org/abs/2602.03128) -->
+**Main result:** Across nine frameworks, orchestration alone increases latency by over 60×. Schema-constrained planning interfaces reduce accuracy by up to 32 points. A mismatched communication topology drops coordination success from above 90% to below 30%.
+
+[Benchmark modules](#benchmark-modules) | [Reproducibility](#reproducibility--artifacts) | [Citation](#citation)
+
+![MAFBench](slogan.png)
 
 ## Why MAFBench?
 
@@ -73,21 +79,15 @@ Analysis and interpretation are documented within individual experiment director
 
 If you use MAFBench in academic work, please cite:
 
-<!-- ```bibtex
+```bibtex
 @article{orogat2026mafbench,
-  title={Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis},
-  author={Orogat, Abdelghny and Rostam, Ana and Mansour, Essam},
-  eprint={2602.03128},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2602.03128}, 
-  year={2026}
+  author  = {Abdelghny Orogat and Ana Rostam and Essam Mansour},
+  title   = {Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance},
+  journal = {Proc. ACM Manag. Data},
+  year    = {2026},
+  doi     = {10.1145/3856318}
 }
 ```
-
-## Contact
-
-Abdelghny Orogat — Concordia University  
-Email: Abdelghny.Orogat@concordia.ca -->
 
 ## License
 
