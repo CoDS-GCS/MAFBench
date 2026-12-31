@@ -1,5 +1,5 @@
 [![Python 3.12.3](https://img.shields.io/badge/python-3.12.3-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Research](https://img.shields.io/badge/status-research-orange.svg)]()
 
 ![MASBench](slogan.png)
@@ -88,3 +88,9 @@ If you use MAFBench in academic work, please cite:
 
 Abdelghny Orogat — Concordia University  
 Email: Abdelghny.Orogat@concordia.ca -->
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
+
+Third-party code keeps its original license, including `multi_agent/agentsNetOriginalCode` and `single_agent/tool_use/StableToolBench`.
