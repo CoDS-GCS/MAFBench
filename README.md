@@ -6,7 +6,7 @@
 
 MAFBench measures how the architecture of an LLM agent framework affects its performance. It fixes the LLM and changes only the design choices: orchestration, memory, planning, specialization and communication topology.
 
-**Paper:** [Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance](https://doi.org/10.1145/3856318), Proc. ACM Manag. Data (SIGMOD 2027). [arXiv](https://arxiv.org/abs/2602.03128)
+**Paper:** [Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance](https://dl.acm.org/doi/10.1145/3856318), Proc. ACM Manag. Data 4(6), 2026 (SIGMOD 2027). [arXiv](https://arxiv.org/abs/2602.03128)
 
 **Main result:** Across nine frameworks, orchestration alone increases latency by over 60×. Schema-constrained planning interfaces reduce accuracy by up to 32 points. A mismatched communication topology drops coordination success from above 90% to below 30%.
 
@@ -84,8 +84,12 @@ If you use MAFBench in academic work, please cite:
   author  = {Abdelghny Orogat and Ana Rostam and Essam Mansour},
   title   = {Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance},
   journal = {Proc. ACM Manag. Data},
+  volume  = {4},
+  number  = {6},
+  pages   = {1--26},
   year    = {2026},
-  doi     = {10.1145/3856318}
+  doi     = {10.1145/3856318},
+  url     = {https://dl.acm.org/doi/10.1145/3856318}
 }
 ```
 
