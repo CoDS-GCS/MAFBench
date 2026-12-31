@@ -93,4 +93,4 @@ Email: Abdelghny.Orogat@concordia.ca -->
 
 Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
 
-Third-party code keeps its original license, including `multi_agent/agentsNetOriginalCode` and `single_agent/tool_use/StableToolBench`.
+Third-party code and datasets keep their original licenses, including `multi_agent/agentsNetOriginalCode`, `single_agent/tool_use/StableToolBench`, and `data/MATH`.
